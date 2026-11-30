@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">catedrilla_appdev</string>
+    <string name="station_code_sdk">%1$s • Android Studio SDK</string>
+    <string name="header_lab">CompLab 2 - Workstation Readiness</string>
+    <string name="default_station_code">PC-07 • Android Studio SDK</string>
+    <string name="default_station_status">Needs Check</string>
+    <string name="default_station_spec">16GB RAM • Emulator KVM • USB Port Checked</string>
+    <string name="btn_switch_pc">Switch PC</string>
+    <string name="btn_inspect">Inspect</string>
+    <string name="btn_share_status">Share Status</string>
+    <string name="btn_call_maintenance">Call Lab Maintenance</string>
+    <string name="station_inspection">Station Inspection</string>
+    <string name="hint_issue_note">Describe peripheral, emulator, or network issue</string>
+    <string name="btn_save_return_status">Save &amp; Return Status</string>
+    <string name="inspect_station_title">Inspect Station: %1$s</string>
+</resources>
+
