@@ -7,29 +7,26 @@
     android:padding="16dp"
     android:fitsSystemWindows="true">
 
-
     <TextView
         android:id="@+id/tvDetailTitle"
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:minHeight="48dp"
         android:gravity="center_vertical"
         android:text="@string/station_inspection"
         android:textSize="20sp"
-        android:textStyle="bold"/>
-
+        android:textStyle="bold" />
 
     <Spinner
         android:id="@+id/spStatus"
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="48dp"
         android:minWidth="200dp"
-        android:layout_marginTop="12dp"/>
-
+        android:layout_marginTop="12dp" />
 
     <EditText
         android:id="@+id/etIssueNote"
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:minWidth="240dp"
         android:minHeight="48dp"
@@ -39,17 +36,14 @@
         android:textColor="#111111"
         android:textColorHint="#49454F"
         android:inputType="textMultiLine"
-        android:minLines="3"/>
-
+        android:minLines="3" />
 
     <Button
         android:id="@+id/btnSaveInspection"
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:minHeight="48dp"
         android:layout_marginTop="16dp"
-        android:text="@string/btn_save_return_status"/>
-
+        android:text="@string/btn_save_return_status" />
 
 </LinearLayout>
-

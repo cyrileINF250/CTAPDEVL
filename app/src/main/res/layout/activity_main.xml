@@ -3,116 +3,15 @@
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:paddingStart="16dp"
-    android:paddingEnd="16dp"
-    android:paddingTop="36dp"
-    android:paddingBottom="24dp">
+    android:layout_height="match_parent">
 
-
-    <TextView
-        android:id="@+id/tvHeaderLab"
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/fcvStationContainer"
         android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:text="@string/header_lab"
-        android:textSize="20sp"
-        android:textStyle="bold"
+        android:layout_height="0dp"
         app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"/>
-
-
-    <RelativeLayout
-        android:id="@+id/rlFeaturedStation"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="14dp"
-        android:padding="14dp"
-        app:layout_constraintTop_toBottomOf="@id/tvHeaderLab"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent">
-
-
-        <TextView
-            android:id="@+id/tvStationCode"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_alignParentStart="true"
-            android:layout_toStartOf="@id/tvStationStatus"
-            android:layout_marginEnd="8dp"
-            android:text="@string/default_station_code"
-            android:textSize="16sp"
-            android:textStyle="bold"/>
-
-
-        <TextView
-            android:id="@+id/tvStationStatus"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_alignParentEnd="true"
-            android:text="@string/default_station_status"
-            android:textColor="#B26A00"
-            android:textStyle="bold"/>
-
-
-        <TextView
-            android:id="@+id/tvStationSpec"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_below="@id/tvStationCode"
-            android:layout_marginTop="6dp"
-            android:text="@string/default_station_spec"/>
-    </RelativeLayout>
-
-
-    <LinearLayout
-        android:id="@+id/llActions"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:orientation="vertical"
-        app:layout_constraintTop_toBottomOf="@id/rlFeaturedStation"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent">
-
-
-        <Button
-            android:id="@+id/btnSwitchStation"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:minHeight="48dp"
-            android:text="@string/btn_switch_pc"/>
-
-
-        <Button
-            android:id="@+id/btnInspectStation"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:minHeight="48dp"
-            android:text="@string/btn_inspect"/>
-
-
-        <Button
-            android:id="@+id/btnShareReport"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:minHeight="48dp"
-            android:text="@string/btn_share_status"/>
-    </LinearLayout>
-
-
-    <Button
-        android:id="@+id/btnSupportCall"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="12dp"
-        android:minHeight="48dp"
-        android:text="@string/btn_call_maintenance"
-        app:layout_constraintTop_toBottomOf="@id/llActions"
-        app:layout_constraintStart_toStartOf="parent"/>
-
+        app:layout_constraintEnd_toEndOf="parent" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
-

@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">catedrilla_appdev</string>
+    <string name="app_name">ebol_appdev</string>
     <string name="station_code_sdk">%1$s • Android Studio SDK</string>
     <string name="header_lab">CompLab 2 - Workstation Readiness</string>
     <string name="default_station_code">PC-07 • Android Studio SDK</string>
@@ -13,5 +13,13 @@
     <string name="hint_issue_note">Describe peripheral, emulator, or network issue</string>
     <string name="btn_save_return_status">Save &amp; Return Status</string>
     <string name="inspect_station_title">Inspect Station: %1$s</string>
+    <string name="inspect_station_room_title">Inspect: %1$s (%2$s)</string>
+    <string name="filter_all">All</string>
+    <string name="filter_needs_check">Needs Check</string>
+    <string name="filter_issues">Issues</string>
+    <string name="sample_card_station_name">PC-01 • CompLab 1</string>
+    <string name="sample_card_status">Status: Ready</string>
+    <string name="sample_card_note">All peripherals verified</string>
+    <string name="card_station_room_format">%1$s • %2$s</string>
+    <string name="card_status_format">Status: %1$s</string>
 </resources>
-
